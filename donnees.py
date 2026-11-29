@@ -1,8 +1,6 @@
 import json
 
 FICHIER = "data.json"
-
-
 def charger():
    
     try:
