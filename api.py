@@ -3,7 +3,6 @@ import requests
 
 URL = "https://openlibrary.org/search.json"
 
-
 def _chercher(parametre, valeur):
     params = {
         parametre: valeur,
