@@ -1,7 +1,6 @@
 import donnees
 import api
 
-
 def afficher_livres(livres):
     if not livres:
         print("\nAucun livre à afficher.")
